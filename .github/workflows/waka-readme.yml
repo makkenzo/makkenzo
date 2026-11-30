@@ -1,34 +1,26 @@
 name: Waka Readme
 
 on:
-    # for manual workflow trigger
-    workflow_dispatch:
-    schedule:
-        # runs at 7 PM UTC (12 AM Almaty time)
-        - cron: '0 19 * * *'
+  workflow_dispatch:
+  schedule:
+    - cron: '0 19 * * *'
 
 jobs:
-    update-readme:
-        name: WakaReadme DevMetrics
-        runs-on: ubuntu-latest
-        steps:
-            # this action name
-            - uses: athul/waka-readme@master # do NOT replace with anything else
-              with:
-                  WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }} # required
-                  ### meta
-                  API_BASE_URL: https://wakatime.com/api # optional
-                  ### content
-                  SHOW_TITLE: true # optional
-                  SECTION_NAME: waka # optional
-                  #   BLOCKS: -> # optional
-                  CODE_LANG: abap # optional
-                  TIME_RANGE: last_30_days # optional
-                  LANG_COUNT: 5 # optional
-                  SHOW_TIME: true # optional
-                  SHOW_TOTAL: true # optional
-                  SHOW_MASKED_TIME: false # optional
-                  ### commit
-                  COMMIT_MESSAGE: updated coding metrics # optional
-                  TARGET_BRANCH: main # optional
-                  TARGET_PATH: README.md # optional
+  update-readme:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: athul/waka-readme@8991b596d85696d98ea96f775390a1bbe266c8c9 # master, 2026-10-23
+        with:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          TIME_RANGE: last_30_days
+          SHOW_TITLE: 'true'
+          SHOW_TOTAL: 'true'
+          CODE_LANG: abap
+          LANG_COUNT: '5'
+          IGNORED_LANGUAGES: Other YAML JSON TOML
+          COMMIT_MESSAGE: 'chore: update WakaTime stats'
+          TARGET_BRANCH: main
+          TARGET_PATH: README.md
+          SHOW_MASKED_TIME: 'true'
