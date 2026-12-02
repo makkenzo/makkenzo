@@ -1,14 +1,14 @@
 <!--START_SECTION:waka-->
 
 ```abap
-From: 30 October 2026 - To: 29 November 2026
+From: 31 October 2026 - To: 30 November 2026
 
-Total Time: 127 hrs 55 mins
+Total Time: 133 hrs 16 mins
 
-TypeScript     59 hrs 17 mins        ███████████▓░░░░░░░░░░░░░   46.35 %
-Bash           4 hrs 7 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.22 %
-JavaScript     3 hrs 31 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.76 %
-Markdown       1 hr 17 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.01 %
+TypeScript     61 hrs 32 mins        ███████████▓░░░░░░░░░░░░░   46.18 %
+Bash           4 hrs 19 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.24 %
+JavaScript     3 hrs 31 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.65 %
+HTML           1 hr 32 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.15 %
 ```
 
 <!--END_SECTION:waka-->
